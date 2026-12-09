@@ -1,0 +1,15 @@
+{
+  "mode": "mock",
+  "mailer": {
+    "from": "billing@example.invalid",
+    "replyTo": "billing@example.invalid",
+    "subjectTemplate": "Invoice {{invoiceNumber}} from {{company}}"
+  },
+  "company": {
+    "name": "Example Trading Co.",
+    "address": "1 Example Street, Cairo",
+    "taxId": "000-000-000"
+  },
+  "outbox": "outbox",
+  "currency": "USD"
+}
